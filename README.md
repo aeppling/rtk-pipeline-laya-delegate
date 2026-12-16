@@ -162,7 +162,7 @@ message = "Do not run this search or open these files yourself: hand the investi
 # with the server below, and it exits after 30 idle minutes.
 [dependency.laya]
 about     = "Laya, an open-source decision model the judge asks"
-needs     = "a fast CPU (Laya runs an AI model on your CPU; on a slow one each tool call waits longer), ~2 GB of free RAM while running, Node.js 20+, ~1.7 GB of model weights downloaded on first start (kept in ~/.cache/receptron-laya)"
+needs     = "fast CPU + 2 GB free RAM (runs locally); Laya runs an AI model on your CPU, so on a slow one each tool call waits longer; not on Intel Macs (onnxruntime ships no build for them); Node.js 20+; ~1.7 GB of model weights downloaded on first start (kept in ~/.cache/receptron-laya)"
 npm       = "@receptron/laya@0.2.0"
 integrity = "sha512-C7eBcUUj/S4Mn2ccQoqflZghEi9OPu6RBUbSjcbnuPbQQAWTVFGxDRoLyyP59hm2t4oF8JbE+dP0IaUE58XsJQ=="
 npm_lock  = '''
